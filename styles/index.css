@@ -111,3 +111,5 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .resume-pages { max-width:880px; margin:0 auto; }
 .resume-page { display:block; width:100%; height:auto; mix-blend-mode:multiply; margin:0 auto; }
 .resume-page + .resume-page { margin-top:12px; padding-top:12px; border-top:1px dashed #e4e4e4; }
+/* the korean title is two longer lines: size it so each line stays whole on desktop */
+.about[lang="ko"] .h2 { font-size:clamp(19px, 1.75vw, 23px); line-height:1.6; }

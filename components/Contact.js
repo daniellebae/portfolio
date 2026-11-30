@@ -1,14 +1,30 @@
 import { useState } from 'react'
 import { site } from '../data/content'
+
+// messages are delivered by FormSubmit (formsubmit.co): free, no account or keys needed.
+// the very first message triggers a one-time activation email to the address below;
+// once that link is clicked, every message lands straight in the inbox.
+const ENDPOINT = `https://formsubmit.co/ajax/${site.email}`
+
 export default function Contact() {
   const [s, setS] = useState('idle')
   async function submit(e) {
-    e.preventDefault(); setS('sending')
-    const { NEXT_PUBLIC_SERVICE_ID: sv, NEXT_PUBLIC_TEMPLATE_ID: tp, NEXT_PUBLIC_USER_ID: u } = process.env
+    e.preventDefault()
+    const form = e.target, f = new FormData(form)
+    if (f.get('_honey')) return // a bot filled the hidden field
+    setS('sending')
     try {
-      if (!sv) throw new Error('not configured')
-      const emailjs = (await import('@emailjs/browser')).default
-      await emailjs.sendForm(sv, tp, e.target, u); setS('sent'); e.target.reset()
+      const res = await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          name: f.get('name'), email: f.get('email'), message: f.get('message'),
+          _subject: `new message from ${f.get('name')} via your portfolio`, _template: 'table', _captcha: 'false',
+        }),
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'send failed')
+      setS('sent'); form.reset()
     } catch { setS('error') }
   }
   return (
@@ -16,6 +32,7 @@ export default function Contact() {
       <input className="input" name="name" placeholder="your name" required aria-label="your name" />
       <input className="input" name="email" type="email" placeholder="your email" required aria-label="your email" />
       <textarea className="input" name="message" rows={5} placeholder="say hi" required aria-label="message" />
+      <input type="text" name="_honey" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
       <div className="flex items-center gap-4">
         <button className="btn solid" disabled={s === 'sending'}>{s === 'sending' ? 'sending…' : 'send message'}</button>
         <span role="status" className="text-xs" style={{ color: '#6b6b6b' }}>
