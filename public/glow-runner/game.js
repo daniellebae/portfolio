@@ -298,9 +298,9 @@
 
       // overlays
       ctx.textAlign = 'center';
-      if (state === 'ready') banner('GLOW RUNNER', 'meet ' + variantName(round) + ' · click / tap / space to play');
-      else if (state === 'paused') banner('PAUSED', 'click or press space to resume');
-      else if (state === 'over') banner('LIGHTS OUT', 'score ' + score + ' · next up: ' + variantName(round + 1));
+      if (state === 'ready') banner('GLOW RUNNER', 'Meet ' + variantName(round) + ' · Click / tap / space to play');
+      else if (state === 'paused') banner('PAUSED', 'Click or press space to resume');
+      else if (state === 'over') banner('LIGHTS OUT', 'Score ' + score + ' · Next up: ' + variantName(round + 1));
     }
 
     function banner(title, sub) {

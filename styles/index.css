@@ -92,7 +92,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 /* hero: brush-stroke hint that about me is below */
 .scroll-hint { position:absolute; left:50%; bottom:26px; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center; gap:8px; color:var(--muted); }
-.scroll-hint-label { font-size:10px; letter-spacing:.22em; text-transform:lowercase; }
+.scroll-hint-label { font-size:10px; letter-spacing:.22em; }
 .scroll-hint-ink { width:12px; height:40px; opacity:.55; }
 .scroll-hint-ink path:first-child { stroke-dasharray:60; stroke-dashoffset:60; animation:inkdraw 2.6s ease-in-out infinite; }
 .scroll-hint-ink path:last-child { opacity:0; animation:inkdrop 2.6s ease-in-out infinite; }
@@ -113,3 +113,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .resume-page + .resume-page { margin-top:12px; padding-top:12px; border-top:1px dashed #e4e4e4; }
 /* the korean title is two longer lines: size it so each line stays whole on desktop */
 .about[lang="ko"] .h2 { font-size:clamp(19px, 1.75vw, 23px); line-height:1.6; }
+/* korean title: always exactly its two lines. it never wraps; instead its size follows the
+   space left beside the stamp (the longer line is ~18.5 characters wide) */
+.about-title-row { container-type:inline-size; }
+.about[lang="ko"] .about-title-row .h2 { white-space:pre !important; font-size:min(23px, calc((100cqi - 96px) / 18.5)); line-height:1.6; }

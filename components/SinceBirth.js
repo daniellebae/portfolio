@@ -33,8 +33,8 @@ export default function SinceBirth() {
     return () => clearTimeout(t)
   }, [])
   return (
-    <p className="since" title="since jan 9, 2006 · 4:30 am">
-      <span className="since-label">i’ve been here for:</span>{' '}
+    <p className="since" title="Since Jan 9, 2006 · 4:30 AM">
+      <span className="since-label">I’ve been here for:</span>{' '}
       {v ? UNITS.map((u, i) => (
         <span key={u} className="since-unit">
           <b key={i === 5 ? v[5] : undefined} className={i === 5 ? 'since-tick' : undefined}>{i > 2 ? String(v[i]).padStart(2, '0') : v[i]}</b>

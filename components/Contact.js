@@ -19,7 +19,7 @@ export default function Contact() {
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           name: f.get('name'), email: f.get('email'), message: f.get('message'),
-          _subject: `new message from ${f.get('name')} via your portfolio`, _template: 'table', _captcha: 'false',
+          _subject: `New message from ${f.get('name')} via your portfolio`, _template: 'table', _captcha: 'false',
         }),
       })
       const data = await res.json().catch(() => ({}))
@@ -29,15 +29,15 @@ export default function Contact() {
   }
   return (
     <form onSubmit={submit} className="grid gap-4 max-w-md">
-      <input className="input" name="name" placeholder="your name" required aria-label="your name" />
-      <input className="input" name="email" type="email" placeholder="your email" required aria-label="your email" />
-      <textarea className="input" name="message" rows={5} placeholder="say hi" required aria-label="message" />
+      <input className="input" name="name" placeholder="Your name" required aria-label="Your name" />
+      <input className="input" name="email" type="email" placeholder="Your email" required aria-label="Your email" />
+      <textarea className="input" name="message" rows={5} placeholder="Say hi" required aria-label="Message" />
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
       <div className="flex items-center gap-4">
-        <button className="btn solid" disabled={s === 'sending'}>{s === 'sending' ? 'sending…' : 'send message'}</button>
+        <button className="btn solid" disabled={s === 'sending'}>{s === 'sending' ? 'Sending…' : 'Send message'}</button>
         <span role="status" className="text-xs" style={{ color: '#6b6b6b' }}>
-          {s === 'sent' && 'thank you! i’ll reply soon.'}
-          {s === 'error' && <>couldn’t send. email me at <a className="underline" href={`mailto:${site.email}`}>{site.email}</a></>}
+          {s === 'sent' && 'Thank you! I’ll reply soon.'}
+          {s === 'error' && <>Couldn’t send. Email me at <a className="underline" href={`mailto:${site.email}`}>{site.email}</a></>}
         </span>
       </div>
     </form>

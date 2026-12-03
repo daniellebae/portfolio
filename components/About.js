@@ -21,7 +21,7 @@ export default function About() {
       <InkPainting />
       <div className="about-inner"><div className="wrap w-full grid md:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] gap-12 md:gap-16 items-start">
         <Reveal>
-          <div className="flex items-start justify-between gap-6 mb-8">
+          <div className="about-title-row flex items-start justify-between gap-6 mb-8">
             <h2 ref={title} className="h2" style={{ marginBottom: 0, whiteSpace: 'pre-line' }}>{t.title}</h2>
             <Stamp text={t.stamp} hint={t.hint} label={t.switchLabel} onClick={() => setLang(lang === 'en' ? 'ko' : 'en')} />
           </div>

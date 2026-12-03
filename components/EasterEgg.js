@@ -2,8 +2,8 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { loadGlowRunner } from '../lib/glowRunner'
 import { typeDelay } from '../lib/typing'
 
-const LINES = ['hi!', "you're still here?", 'click on me :)']
-const GAME_LINE = ['another fun fact about me is that i love smiskis :) feel free to stick around and play the smiski game']
+const LINES = ['Hi!', "You're still here?", 'Click on me :)']
+const GAME_LINE = ['Another fun fact about me is that I love Smiskis :) Feel free to stick around and play the Smiski game']
 
 // types each line with the same choppy rhythm as the hero, backspaces, then types the next
 // pace: { speed: multiplier on the typing delay, lead: ms before typing, hold: ms a line stays, erase: ms per backspace }
@@ -77,14 +77,14 @@ function GameModal({ onClose }) {
   const line = useTyping(GAME_LINE, true)
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-6" style={{ background: 'rgba(255,255,255,.9)', backdropFilter: 'blur(18px)' }}
-      role="dialog" aria-modal="true" aria-label="glow runner game" onMouseDown={e => e.target === e.currentTarget && onClose()}>
+      role="dialog" aria-modal="true" aria-label="Glow Runner game" onMouseDown={e => e.target === e.currentTarget && onClose()}>
       <div className="w-full max-w-3xl bg-white rounded-3xl p-6 md:p-10" style={{ border: '1px solid var(--line)', boxShadow: '0 30px 80px rgba(0,0,0,.08)' }}>
         <div className="flex justify-between items-start mb-6">
-          <div className="pr-6"><p className="game-line" aria-label={GAME_LINE[0]}><span aria-hidden="true">{line}<span className="caret" /></span></p><h2 className="text-2xl font-normal">glow runner</h2></div>
-          <button className="btn" onClick={onClose}>close</button>
+          <div className="pr-6"><p className="game-line" aria-label={GAME_LINE[0]}><span aria-hidden="true">{line}<span className="caret" /></span></p><h2 className="text-2xl font-normal">Glow Runner</h2></div>
+          <button className="btn" onClick={onClose}>Close</button>
         </div>
         <canvas ref={ref} />
-        <p className="text-center text-[11px] mt-5" style={{ color: '#8a8a8a' }}>space / ↑ jump · ↓ duck (swipe down on mobile) · a new friend every round</p>
+        <p className="text-center text-[11px] mt-5" style={{ color: '#8a8a8a' }}>Space / ↑ jump · ↓ duck (swipe down on mobile) · A new friend every round</p>
       </div>
     </div>
   )
@@ -106,12 +106,12 @@ export default function EasterEgg() {
 
   return (
     <div data-no-decrypt>
-      <button ref={btn} onClick={() => setOpen(true)} className="egg" aria-label="hi! you're still here? click on me to play a little game. fun fact: i was born in the year of the wood rooster">
+      <button ref={btn} onClick={() => setOpen(true)} className="egg" aria-label="Hi! You're still here? Click on me to play a little game. Fun fact: I was born in the year of the Wood Rooster">
         <span className="egg-line" aria-hidden="true">{text}<span className="caret" /></span>
         <span className="egg-row">
           <span />
           <RoosterSeal />
-          <span className="egg-fact" aria-hidden="true">born in the year<br />of the wood rooster</span>
+          <span className="egg-fact" aria-hidden="true">Born in the year<br />of the Wood Rooster</span>
         </span>
       </button>
       {open && <GameModal onClose={close} />}

@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>danielle | portfolio</title>
+        <title>Danielle | Portfolio</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="description" content="Marketing director, photographer and writer." />
       </Head>
@@ -28,14 +28,14 @@ export default function Home() {
           <div className="wrap grid md:grid-cols-2 gap-12 items-center w-full" style={{ opacity: heroFade, transform: `scale(${0.96 + heroFade * 0.04})`, transition: 'opacity .1s linear' }}>
             <div><Typewriter />
               <StampLinks /></div>
-            <Img src={site.portrait} alt="portrait of danielle" className="w-full" style={{ aspectRatio: '3/4', maxWidth: 270, justifySelf: 'end', objectPosition: '60% 50%' }} />
+            <Img src={site.portrait} alt="Portrait of Danielle" className="w-full" style={{ aspectRatio: '3/4', maxWidth: 270, justifySelf: 'end', objectPosition: '60% 50%' }} />
           </div>
           <ScrollHint />
         </section>
         <About />
       </main>
       <footer style={{ padding: '120px 0 100px' }}><Reveal><SinceBirth /><EasterEgg /></Reveal>
-        <p className="text-center text-[11px] mt-10" style={{ color: '#8a8a8a' }}>© {new Date().getFullYear()} danielle</p></footer>
+        <p className="text-center text-[11px] mt-10" style={{ color: '#8a8a8a' }}>© {new Date().getFullYear()} Danielle</p></footer>
     </>
   )
 }

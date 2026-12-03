@@ -19,12 +19,12 @@ const ICONS = {
 }
 
 const STAMPS = [
-  { href: '/resume', label: 'resume', icon: 'resume', tilt: -4 },
-  { href: '/gallery', label: 'photo gallery', icon: 'gallery', tilt: 3 },
-  { href: '/campaigns', label: 'my campaigns', icon: 'campaigns', tilt: -2 },
-  { href: '#about', label: 'about me', icon: 'initials', tilt: 4 },
-  { href: '/writing', label: 'written works', icon: 'writing', tilt: -3 },
-  { href: '/contact', label: 'contact me', icon: 'contact', tilt: 2 },
+  { href: '/resume', label: 'Resume', icon: 'resume', tilt: -4 },
+  { href: '/gallery', label: 'Photo gallery', icon: 'gallery', tilt: 3 },
+  { href: '/campaigns', label: 'My campaigns', icon: 'campaigns', tilt: -2 },
+  { href: '#about', label: 'About me', icon: 'initials', tilt: 4 },
+  { href: '/writing', label: 'Written works', icon: 'writing', tilt: -3 },
+  { href: '/contact', label: 'Contact me', icon: 'contact', tilt: 2 },
 ]
 
 function Seal({ icon, seed }) {
@@ -53,9 +53,9 @@ function Seal({ icon, seed }) {
 
 export default function StampLinks() {
   return (
-    <nav className="stamp-links" aria-label="explore">
+    <nav className="stamp-links" aria-label="Explore">
       {STAMPS.map((s, i) => (
-        <Link key={s.href} href={s.href} className="stamp-link" style={{ '--tilt': `${s.tilt}deg` }} aria-label={`go to ${s.label}`}>
+        <Link key={s.href} href={s.href} className="stamp-link" style={{ '--tilt': `${s.tilt}deg` }} aria-label={`Go to ${s.label.toLowerCase()}`}>
           <Seal icon={s.icon} seed={i * 7 + 3} />
           <span className="stamp-tip" aria-hidden="true">{s.label}{s.href === '#about' ? ' ↓' : ' →'}</span>
         </Link>

@@ -12,13 +12,13 @@ export default function Lightbox({ items, index, onClose }) {
   const it = shown[i]; if (!it) return null
   return (
     <div className="fixed inset-0 z-50 flex flex-col items-center justify-center p-6" style={{ background: 'rgba(255,255,255,.94)', backdropFilter: 'blur(18px)' }} role="dialog" aria-modal="true" onMouseDown={e => e.target === e.currentTarget && onClose()}>
-      <button className="btn absolute top-5 right-5" onClick={onClose}>close</button>
+      <button className="btn absolute top-5 right-5" onClick={onClose}>Close</button>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={it.src} alt={it.caption || ''} style={{ maxWidth: '92vw', maxHeight: '78vh', borderRadius: 16, objectFit: 'contain' }} />
       <div className="flex items-center gap-6 mt-5 text-xs" style={{ color: '#6b6b6b' }}>
-        {shown.length > 1 && <button className="btn" onClick={() => setI((i - 1 + shown.length) % shown.length)} aria-label="previous">←</button>}
+        {shown.length > 1 && <button className="btn" onClick={() => setI((i - 1 + shown.length) % shown.length)} aria-label="Previous">←</button>}
         <span>{it.caption}</span>
-        {shown.length > 1 && <button className="btn" onClick={() => setI((i + 1) % shown.length)} aria-label="next">→</button>}
+        {shown.length > 1 && <button className="btn" onClick={() => setI((i + 1) % shown.length)} aria-label="Next">→</button>}
       </div>
     </div>
   )
