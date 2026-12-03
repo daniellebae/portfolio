@@ -19,7 +19,8 @@ export default function Piece({ slug }) {
           <Reveal delay={80}><div className={poem ? 'poem' : 'prose'}>
             {blocks.map((b, k) => <p key={k}>{b}</p>)}
           </div>
-            {w.link && <a className="btn mt-10" href={w.link} target="_blank" rel="noreferrer">read the original ↗</a>}</Reveal>
+            {w.link && <a className="btn mt-10" href={w.link} target="_blank" rel="noreferrer">
+              {w.link.includes('/article/') ? 'read the full article on The Daily ↗' : 'find it on my author page at The Daily ↗'}</a>}</Reveal>
         </div>
         <PrevNext list={writings} i={i} base="/writing" />
       </article>
