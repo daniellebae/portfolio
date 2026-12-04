@@ -117,3 +117,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
    space left beside the stamp (the longer line is ~18.5 characters wide) */
 .about-title-row { container-type:inline-size; }
 .about[lang="ko"] .about-title-row .h2 { white-space:pre !important; font-size:min(23px, calc((100cqi - 96px) / 18.5)); line-height:1.6; }
+
+/* campaign posts: each post's slides in a swipeable row */
+.post { margin-bottom:72px; scroll-margin-top:90px; }
+.post-row { display:grid; grid-auto-flow:column; grid-auto-columns:clamp(200px, 26%, 260px); gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:12px; }
+.post-slide { scroll-snap-align:start; display:block; border-radius:14px; overflow:hidden; border:1px solid var(--line); background:#fff; }
+.post-slide img { display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; }
+.chip { font-size:12px; padding:6px 12px; border:1px solid var(--line); border-radius:999px; color:var(--ink); transition:border-color .2s, background .2s; }
+.chip:hover { border-color:var(--ink); }
+@media (max-width: 640px) { .post-row { grid-auto-columns:72%; } }

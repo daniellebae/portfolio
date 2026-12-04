@@ -42,38 +42,47 @@ export const gallery = [ // add files to /public/images/gallery and list them he
   { src: '/images/gallery/02.jpg', title: 'Friends and a dog on the beach at golden hour' },
 ]
 // ✏️ campaigns: each card opens its own page at /campaigns/<slug>
-//   image:   the cover shown on the card
-//   graphics: every graphic for that campaign (shown in a grid; click to enlarge)
-//   details: paragraphs telling the story; results: short bullet points
+//   posts: each social post in the campaign, shown as its own carousel (slides in order).
+//          a post with no slides yet stays hidden until its images are added.
+//   image: the cover on the campaign card (defaults to the first slide of the first post)
+const slides = (folder, alts) => alts.map((alt, i) => ({ src: `/images/campaigns/${folder}/${String(i + 1).padStart(2, '0')}.webp`, alt }))
+
 export const campaigns = [
   {
-    slug: 'campaign-one', org: 'RSO name', title: 'Campaign title', type: 'Social + graphics', date: '2026',
-    blurb: 'One line about the goal and the result.',
-    image: '',
-    graphics: [{ src: '', caption: 'Graphic caption' }, { src: '', caption: 'Graphic caption' }, { src: '', caption: 'Graphic caption' }],
-    role: 'Marketing director',
-    details: ['The brief: what the organization needed and who it was for.', 'What I made: the concept, the visual direction, and how the pieces worked together.'],
-    results: ['A result, e.g. +40% event sign-ups', 'Another result, e.g. 2.1k impressions in a week'],
-  },
-  {
-    slug: 'campaign-two', org: 'RSO name', title: 'Campaign title', type: 'Social + graphics', date: '2026',
-    blurb: 'One line about the goal and the result.',
-    image: '',
-    graphics: [{ src: '', caption: 'Graphic caption' }, { src: '', caption: 'Graphic caption' }],
-    role: 'Marketing lead',
-    details: ['The brief: what the organization needed and who it was for.', 'What I made: the concept, the visual direction, and how the pieces worked together.'],
-    results: ['A result', 'Another result'],
-  },
-  {
-    slug: 'campaign-three', org: 'RSO name', title: 'Campaign title', type: 'Social + graphics', date: '2025',
-    blurb: 'One line about the goal and the result.',
-    image: '',
-    graphics: [{ src: '', caption: 'Graphic caption' }, { src: '', caption: 'Graphic caption' }, { src: '', caption: 'Graphic caption' }],
-    role: 'Designer',
-    details: ['The brief: what the organization needed and who it was for.', 'What I made: the concept, the visual direction, and how the pieces worked together.'],
-    results: ['A result', 'Another result'],
+    slug: 'business-impact-group-fall-26', org: 'Business Impact Group', title: 'Fall ’26 Business Impact Group', type: 'Instagram posts + carousels', date: 'Fall 2026',
+    blurb: 'Social content for UW’s largest undergraduate consulting organization.',
+    role: 'Director of Marketing',
+    details: [], results: [],
+    posts: [
+      { slug: 'executive-team', title: 'BIG executive team 2026–27', slides: slides('big-fall-26/01-executive-team', [
+        'Cover: BIG executive team 2026–27 group photo',
+        'Reva Kulkarni, Internal Co-President', 'Kian Gaskill, External Co-President', 'Jasmine Darmadi, Director of Project Management',
+        'Halina Sosnowski, Director of Membership', 'Kendra Lee, Director of Finance & Strategy', 'Twisha Santra, Director of Community Engagement',
+        'Echo He, Director of External Relations', 'Aarnav Mehta, Director of Member Development', 'Danielle Bae, Director of Marketing',
+        'Gina Lee, Director of Business Impact Magazine', 'Anhui Ang, Director of Client Relations',
+      ]) },
+      { slug: 'what-is-big', title: 'What is BIG?', slides: slides('big-fall-26/02-what-is-big', [
+        'What is BIG? title slide', 'Mission: consulting small businesses and empowering students, founded in 1999',
+        'Tracks: the National Consulting Program and CORE', 'By the numbers: 19 client engagements, 134 student positions, 26 projects',
+        'Business Impact, the student-run magazine', 'Where alumni work', 'Join us: new member applications open 10/6',
+      ]) },
+      { slug: 'recruiting-events', title: 'BIG recruiting events', slides: [] },
+      { slug: 'exec-coffee-chats', title: 'BIG exec coffee chats', slides: [] },
+      { slug: 'project-manager-applications', title: 'BIG project manager applications open', slides: [] },
+      { slug: 'continuation-forms', title: 'BIG continuation forms', slides: [] },
+      { slug: 'accenture-speaker-panel', title: 'Accenture speaker panel', slides: [] },
+      { slug: 'accenture-speaker-panel-recap', title: 'Accenture speaker panel recap', slides: [] },
+      { slug: 'alumni-speaker-panel', title: 'BIG alumni speaker panel', slides: [] },
+      { slug: 'alumni-speaker-panel-recap', title: 'BIG alumni speaker panel recap', slides: [] },
+    ],
   },
 ]
+// the cover and the list of posts that have slides
+campaigns.forEach(c => {
+  c.posts = (c.posts || []).filter(p => p.slides.length)
+  c.image = c.image || (c.posts[0] && c.posts[0].slides[0].src) || ''
+  c.graphics = c.graphics || []
+})
 
 // ✏️ written works: each opens its own page at /writing/<slug>
 //   articles published in The Daily show a short description and link to the full piece;
