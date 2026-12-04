@@ -66,14 +66,24 @@ export const campaigns = [
         'Tracks: the National Consulting Program and CORE', 'By the numbers: 19 client engagements, 134 student positions, 26 projects',
         'Business Impact, the student-run magazine', 'Where alumni work', 'Join us: new member applications open 10/6',
       ]) },
-      { slug: 'recruiting-events', title: 'BIG recruiting events', slides: [] },
-      { slug: 'exec-coffee-chats', title: 'BIG exec coffee chats', slides: [] },
-      { slug: 'project-manager-applications', title: 'BIG project manager applications open', slides: [] },
-      { slug: 'continuation-forms', title: 'BIG continuation forms', slides: [] },
-      { slug: 'accenture-speaker-panel', title: 'Accenture speaker panel', slides: [] },
-      { slug: 'accenture-speaker-panel-recap', title: 'Accenture speaker panel recap', slides: [] },
-      { slug: 'alumni-speaker-panel', title: 'BIG alumni speaker panel', slides: [] },
-      { slug: 'alumni-speaker-panel-recap', title: 'BIG alumni speaker panel recap', slides: [] },
+      { slug: 'recruiting-events', title: 'BIG recruiting events', slides: slides('big-fall-26/03-recruiting-events', [
+        'BIG recruiting events: attend 2 of 3 events to apply', 'Calendar: speaker panel and info session 10/2, casing and resume workshop 10/5, game night 10/6', 'Applications open Tuesday 10/6 and close Saturday 10/10',
+      ]) },
+      { slug: 'exec-coffee-chats', title: 'BIG exec coffee chats', slides: slides('big-fall-26/04-exec-coffee-chats', ['BIG executive coffee chats, open to prospective and current members']) },
+      { slug: 'project-manager-applications', title: 'BIG project manager applications open', slides: slides('big-fall-26/05-project-manager-applications', ['BIG project manager applications open, due October 8']) },
+      { slug: 'continuation-forms', title: 'BIG continuation forms', slides: slides('big-fall-26/06-continuation-forms', [
+        'What are BIG continuation forms?', 'Who they’re for: returning consultants continuing into next quarter', 'Can I apply after skipping a quarter? Yes.',
+        'Where to find the form: Slack and Linktree', 'When they’re due: one week after BIG applications', 'Fall quarter deadline: Friday, October 16, 11:59 PM PST',
+        'Standout applications may be considered for a project manager role',
+      ]) },
+      { slug: 'accenture-speaker-panel', title: 'Accenture speaker panel', slides: slides('big-fall-26/07-accenture-speaker-panel', ['Accenture speaker panel, November 9, open to all students, with BITS and the Foster Consulting and Business Development Center']) },
+      { slug: 'accenture-speaker-panel-recap', title: 'Accenture speaker panel recap', slides: slides('big-fall-26/08-accenture-speaker-panel-recap', [
+        'Accenture speaker panel recap: group photo of attendees', 'Catering and the Accenture speakers on stage', 'Thank you to everyone who came, and the BIG exec team',
+      ]) },
+      { slug: 'alumni-speaker-panel', title: 'BIG alumni speaker panel', slides: slides('big-fall-26/09-alumni-speaker-panel', ['BIG alumni speaker panel, November 20, open to all students']) },
+      { slug: 'alumni-speaker-panel-recap', title: 'BIG alumni speaker panel recap', slides: slides('big-fall-26/10-alumni-speaker-panel-recap', [
+        'BIG alumni speaker panel recap: group photo', 'Pizza and the networking session', 'Thank you to everyone who came, and special thanks to our alumni',
+      ]) },
     ],
   },
 ]
