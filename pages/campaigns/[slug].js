@@ -16,7 +16,7 @@ export default function Campaign({ slug }) {
     <Layout title={c.title} description={c.blurb}>
       <article className="wrap">
         <Link href="/campaigns" className="text-xs underline inline-block mb-10 min-h-[44px]">← All campaigns</Link>
-        <Reveal><p className="eyebrow">{[c.org, c.type, c.date].filter(Boolean).join(' · ')}</p>
+        <Reveal>
           <h2 className="h2">{c.title}</h2>
           <p className="p mb-12" style={{ maxWidth: '60ch' }}>{c.blurb}</p></Reveal>
         {!posts.length && <Reveal delay={80}><Img src={c.image} alt={c.title} className="w-full mb-16" style={{ aspectRatio: '16/9' }} /></Reveal>}
