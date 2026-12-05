@@ -20,7 +20,7 @@ export default function Piece({ slug }) {
             {blocks.map((b, k) => <p key={k}>{b}</p>)}
           </div>
             {w.link && <a className="btn mt-10" href={w.link} target="_blank" rel="noreferrer">
-              {w.link.includes('/article/') ? 'Read the full article on The Daily ↗' : 'Find it on my author page at The Daily ↗'}</a>}</Reveal>
+              {w.linkLabel || (w.link.includes('/article/') ? 'Read the full article on The Daily ↗' : 'Find it on my author page at The Daily ↗')}</a>}</Reveal>
         </div>
         <PrevNext list={writings} i={i} base="/writing" />
       </article>
