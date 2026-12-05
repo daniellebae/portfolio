@@ -18,7 +18,7 @@ export default function Campaign({ slug }) {
         <Link href="/campaigns" className="text-xs underline inline-block mb-10 min-h-[44px]">← All campaigns</Link>
         <Reveal>
           <h2 className="h2">{c.title}</h2>
-          <p className="p mb-12" style={{ maxWidth: '60ch' }}>{c.blurb}</p></Reveal>
+          <p className="p mb-12 one-line">{c.blurb}</p></Reveal>
         {!posts.length && <Reveal delay={80}><Img src={c.image} alt={c.title} className="w-full mb-16" style={{ aspectRatio: '16/9' }} /></Reveal>}
         {!(c.details?.length > 0 || c.results?.length > 0) && c.role && <Reveal><p className="text-sm mb-14" style={{ color: '#6b6b6b' }}>My role: <span style={{ color: 'var(--ink)' }}>{c.role}</span></p></Reveal>}
         {(c.details?.length > 0 || c.results?.length > 0) && <div className="grid md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] gap-12 mb-16">
@@ -29,7 +29,7 @@ export default function Campaign({ slug }) {
               <dd><ul className="grid gap-2">{c.results.map((r, k) => <li key={k}>{r}</li>)}</ul></dd></div>}
           </dl></Reveal>
         </div>}
-        {posts.map(p => <Reveal key={p.slug}><PostCarousel post={p} onOpen={i => setOpen({ items: p.slides.map(s => ({ src: s.src, caption: s.alt })), index: i })} /></Reveal>)}
+        {posts.map((p, n) => <Reveal key={p.slug}><PostCarousel post={p} first={n === 0} onOpen={i => setOpen({ items: p.slides.map(s => ({ src: s.src, caption: s.alt })), index: i })} /></Reveal>)}
         {!!graphics.length && <>
           <Reveal><p className="eyebrow">The graphics</p></Reveal>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">

@@ -119,9 +119,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .about[lang="ko"] .about-title-row .h2 { white-space:pre !important; font-size:min(23px, calc((100cqi - 96px) / 18.5)); line-height:1.6; }
 
 /* campaign posts: all of a post's slides in a grid, posts separated by a faint line */
-.post { padding-top:36px; margin-top:36px; border-top:1px solid var(--line); scroll-margin-top:90px; }
-.post:first-of-type { border-top:0; margin-top:0; padding-top:0; }
-.post-title { font-size:15px; font-weight:500; margin-bottom:16px; }
+.post { padding-top:64px; margin-top:56px; border-top:1px solid var(--line); scroll-margin-top:90px; }
+.post.first { border-top:0; margin-top:0; padding-top:0; }
+.post-title { font-size:15px; font-weight:500; margin-bottom:24px; }
 .post-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; }
 @media (min-width: 640px) { .post-grid { grid-template-columns:repeat(4, minmax(0,1fr)); } }
 @media (min-width: 900px) { .post-grid { grid-template-columns:repeat(5, minmax(0,1fr)); } }
