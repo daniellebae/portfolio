@@ -20,9 +20,8 @@ export default function Campaign({ slug }) {
           <h2 className="h2">{c.title}</h2>
           <p className="p mb-12" style={{ maxWidth: '60ch' }}>{c.blurb}</p></Reveal>
         {!posts.length && <Reveal delay={80}><Img src={c.image} alt={c.title} className="w-full mb-16" style={{ aspectRatio: '16/9' }} /></Reveal>}
-        {posts.length > 1 && <Reveal><nav className="flex flex-wrap gap-2 mb-12" aria-label="Posts in this campaign">
-          {posts.map(p => <a key={p.slug} href={`#${p.slug}`} className="chip">{p.title}</a>)}</nav></Reveal>}
-        {(c.details?.length > 0 || c.role || c.results?.length > 0) && <div className="grid md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] gap-12 mb-16">
+        {!(c.details?.length > 0 || c.results?.length > 0) && c.role && <Reveal><p className="text-sm mb-14" style={{ color: '#6b6b6b' }}>My role: <span style={{ color: 'var(--ink)' }}>{c.role}</span></p></Reveal>}
+        {(c.details?.length > 0 || c.results?.length > 0) && <div className="grid md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] gap-12 mb-16">
           <Reveal>{(c.details || []).map((p, k) => <p key={k} className="p mb-5" style={{ maxWidth: '62ch' }}>{p}</p>)}</Reveal>
           <Reveal delay={100}><dl className="text-sm">
             {c.role && <div className="py-4" style={{ borderTop: '1px solid var(--line)' }}><dt className="text-xs mb-1" style={{ color: '#6b6b6b' }}>My role</dt><dd>{c.role}</dd></div>}
