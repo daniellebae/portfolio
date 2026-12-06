@@ -2,6 +2,7 @@
 export const site = {
   name: 'danielle',
   email: 'daniellebae06@gmail.com',
+  emails: [['Personal', 'daniellebae06@gmail.com'], ['School', 'seewon@uw.edu']], // shown on the contact page
   resume: '/files/resume.pdf',
   portrait: '/images/portrait.jpg', // your photo (right side of the hero)
   // about me: english + korean, switched with the red stamp
