@@ -125,6 +125,15 @@ export const campaigns = [
         'Judging', 'Vision board', 'January calendar', 'Partiful: community night next Friday (1/23)', 'Join us for community dinner',
         'Thank you: feedback form',
       ]) },
+      { slug: 'demo-day-luma', title: 'Demo Day Luma Graphics', ratio: '1 / 1', slides: slides('dubhacks-next/06-demo-day-luma', [
+        'NEXT batch 5 Demo Day in yellow pixel type with a pink pixel dinosaur', 'NEXT batch 5 Demo Day with soft orange gradient blobs',
+        'NEXT Demo Day in green pixel type above a pixel-art park bench, lamp and tree', 'NEXT Demo Day pixel park scene, alternate layout',
+        'NEXT batch 5 Demo Day in yellow pixel type with blue and yellow shapes',
+      ]) },
+      { slug: 'demo-day-recap', title: 'Demo Day Recap', slides: slides('dubhacks-next/07-demo-day-recap', [
+        'NEXT batch 5 Demo Day recap', ...Array.from({ length: 13 }, (_, i) => `Demo Day photo gallery ${String(i + 1).padStart(2, '0')}: team presentations and booths`),
+        'Thank you, batch 5: group photos in front of the Demo Day screen',
+      ]) },
     ],
   },
 ]
