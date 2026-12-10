@@ -130,6 +130,7 @@ export const campaigns = [
       ]) },
       { slug: 'project-series', title: 'Batch 5 Project Series', slides: slides('dubhacks-next/09-project-series', [
         'Meet Iris', 'Iris team: Sthiti Patnaik and Saachi Dhamija', 'Iris poster on a tablet', 'Meet Madr', 'Madr team: Azim Memon and Abraham Gibson', 'Madr poster on a tablet', 'Meet ClearLobby', 'ClearLobby team: Shruthika Balasubramanian', 'ClearLobby poster on a tablet', 'Meet Query', 'Query team: Shreya Pandey and Saachi Surana', 'Query poster on a tablet', 'Meet MindMark', 'MindMark team: Chandana Robba', 'MindMark poster on a tablet', 'Meet Catalvst', 'Catalvst team: Aaron Li and William Pantel', 'Catalvst poster on a tablet',
+        'Meet Healr', 'Healr team: Advait Raman', 'Healr poster on a tablet', 'Meet Qualty', 'Qualty team: Samuel Purnama, Reuben Santoso and Jove Pendapotan', 'Qualty poster on a tablet', 'Meet Wallzy', 'Wallzy team: Patrick Wijaya, George Evans Daenuwy, Calista Vidianto and Kezia Joesoef', 'Wallzy poster on a tablet', 'Meet BeamBell', 'BeamBell team: Arvin Hakakian and Anant Dhokia', 'BeamBell poster on a tablet', 'Meet Zither', 'Zither team: Alexander Zhu', 'Zither poster on a tablet', 'Meet Sparks', 'Sparks team: Zahra Taher and Aleeza Bhatti', 'Sparks poster on a tablet',
       ]) },
       { slug: 'demo-day-luma', title: 'Demo Day Luma Graphics', ratio: '1 / 1', slides: slides('dubhacks-next/06-demo-day-luma', [
         'NEXT batch 5 Demo Day in yellow pixel type with a pink pixel dinosaur', 'NEXT batch 5 Demo Day with soft orange gradient blobs',
