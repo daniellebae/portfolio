@@ -93,6 +93,9 @@ export const campaigns = [
     role: 'Director of Marketing & Sponsorship',
     details: [], results: [],
     posts: [
+      { slug: 'meet-exec', title: 'Meet the NEXT Exec', slides: slides('dubhacks-next/08-meet-exec', [
+        'Meet exec: pixel type with a yellow pixel dinosaur', 'Sthiti Patnaik, Managing Director', 'Anshul Shah, Managing Director', 'Meera Patel, Director of Projects', 'Jordan Lee, Director of Projects', 'Aarfan Hussain, EiR Director', 'Victor Liu, Director of Technology', 'Sanjana Satagopan, Director of Community', 'Areej Hassan, Director of Marketing', 'Danielle Bae, Director of Marketing',
+      ]) },
       { slug: 'meet-batch-5', title: 'Meet Batch 5', slides: slides('dubhacks-next/00-meet-batch-5', [
         'Meet Batch 5 title slide',
         'Iris: Sthiti Patnaik and Saachi Dhamja', 'Madr: Azim Manon and Abraham Gibson', 'ClearLobby: Shruthika Balasubramanian',
