@@ -119,6 +119,12 @@ export const campaigns = [
         'batch 5 in tilted italic type on red', 'NEXT batch 5 in red on navy', 'Batch 5 member names in red on navy', 'NEXT batch 5 in soft blue on navy',
         'Batch 5 member names in soft blue on navy', 'next wordmark on black', 'Three stars: @ next batch 05, ideate. build. create.',
       ]) },
+      { slug: 'meeting-slides', title: 'Meeting Slides', ratio: '16 / 9', wide: true, slides: slides('dubhacks-next/05-meeting-slides', [
+        'Welcome to next, batch 5', 'Meeting types and an introduction to the EiR and Projects tracks', 'Expectations: attendance, announcements, consistency',
+        'The next ones on us: batch coffee chats', 'Introductions', 'Moonshots', 'Rules: make a company that fits the cards you draw', 'Swap',
+        'Judging', 'Vision board', 'January calendar', 'Partiful: community night next Friday (1/23)', 'Join us for community dinner',
+        'Thank you: feedback form',
+      ]) },
     ],
   },
 ]
