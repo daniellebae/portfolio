@@ -15,7 +15,7 @@ export default function Stamp({ text, hint, label, onClick }) {
         </defs>
         <g filter="url(#stamp-worn)">
           <rect x="4" y="4" width="92" height="92" rx="5" fill={RED} />
-          <rect x="15" y="15" width="70" height="70" rx="2" fill="#fff" />
+          <rect x="15" y="15" width="70" height="70" rx="2" style={{ fill: 'var(--bg)' }} />
           <text transform="translate(50 52) scale(1 1.5)" textAnchor="middle" dominantBaseline="central"
             fontSize={hangul ? 30 : text.length > 4 ? 24 : 29} fontWeight="700" textLength={text.length > 4 ? 64 : 60} lengthAdjust="spacingAndGlyphs"
             fill={RED} stroke={RED} strokeWidth="1.6" strokeLinejoin="round"

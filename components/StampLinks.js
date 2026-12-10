@@ -40,7 +40,7 @@ function Seal({ icon, seed }) {
       </defs>
       <g filter={`url(#${id})`}>
         <rect x="4" y="4" width="92" height="92" rx="5" fill={RED} />
-        <rect x="13" y="13" width="74" height="74" rx="2" fill="#fff" />
+        <rect x="13" y="13" width="74" height="74" rx="2" style={{ fill: 'var(--bg)' }} />
         {icon === 'initials'
           ? <text transform="translate(50 52) scale(1 1.5)" textAnchor="middle" dominantBaseline="central" fontSize="32" fontWeight="700"
               textLength="52" lengthAdjust="spacingAndGlyphs" fill={RED} stroke={RED} strokeWidth="1.6" strokeLinejoin="round"

@@ -15,7 +15,7 @@ export default function Piece({ slug }) {
         <div style={{ maxWidth: '64ch' }}>
           <Reveal><p className="eyebrow">{[w.kind, w.publication, w.date].filter(Boolean).join(' · ')}</p>
             <h2 className="h2">{w.title}</h2>
-            {w.blurb && <p className="text-sm mb-12" style={{ color: '#6b6b6b' }}>{w.blurb}</p>}</Reveal>
+            {w.blurb && <p className="text-sm mb-12" style={{ color: 'var(--muted)' }}>{w.blurb}</p>}</Reveal>
           <Reveal delay={80}><div className={poem ? 'poem' : 'prose'}>
             {blocks.map((b, k) => <p key={k}>{b}</p>)}
           </div>

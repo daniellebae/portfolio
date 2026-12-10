@@ -35,7 +35,7 @@ export default function Home() {
         <About />
       </main>
       <footer style={{ padding: '120px 0 100px' }}><Reveal><SinceBirth /><EasterEgg /></Reveal>
-        <p className="text-center text-[11px] mt-10" style={{ color: '#8a8a8a' }}>© {new Date().getFullYear()} Danielle</p></footer>
+        <p className="text-center text-[11px] mt-10" style={{ color: 'var(--faint)' }}>© {new Date().getFullYear()} Danielle</p></footer>
     </>
   )
 }

@@ -38,7 +38,7 @@ function RoosterSeal() {
       </defs>
       <g filter="url(#seal-worn)">
         <rect x="4" y="4" width="92" height="92" rx="5" fill={RED} />
-        <rect x="13" y="13" width="74" height="74" rx="2" fill="#fff" />
+        <rect x="13" y="13" width="74" height="74" rx="2" style={{ fill: 'var(--bg)' }} />
         <g fill="none" stroke={RED} strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round">
           <path d="M35 27 C33 21 37 19 39 24 C39 18 44 18 44 24 C46 19 50 21 46 28" />
           <path d="M37 41 C31 38 31 28 38 27 C43 26 47 28 47 32" />
@@ -66,7 +66,7 @@ function GameModal({ onClose }) {
     let game = null, alive = true
     loadGlowRunner().then(() => {
       if (!alive || !ref.current) return
-      game = window.GlowRunner.mount(ref.current)
+      game = window.GlowRunner.mount(ref.current, { background: getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#E3DAC9' })
       ref.current.focus({ preventScroll: true })
     })
     const k = e => e.key === 'Escape' && onClose()
@@ -76,15 +76,15 @@ function GameModal({ onClose }) {
   }, [onClose])
   const line = useTyping(GAME_LINE, true)
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-6" style={{ background: 'rgba(255,255,255,.9)', backdropFilter: 'blur(18px)' }}
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-6" style={{ background: 'rgba(227,218,201,.9)', backdropFilter: 'blur(18px)' }}
       role="dialog" aria-modal="true" aria-label="Glow Runner game" onMouseDown={e => e.target === e.currentTarget && onClose()}>
-      <div className="w-full max-w-3xl bg-white rounded-3xl p-6 md:p-10" style={{ border: '1px solid var(--line)', boxShadow: '0 30px 80px rgba(0,0,0,.08)' }}>
+      <div className="w-full max-w-3xl bg-[var(--bg)] rounded-3xl p-6 md:p-10" style={{ border: '1px solid var(--line)', boxShadow: '0 30px 80px rgba(27,42,73,.10)' }}>
         <div className="flex justify-between items-start mb-6">
           <div className="pr-6"><p className="game-line" aria-label={GAME_LINE[0]}><span aria-hidden="true">{line}<span className="caret" /></span></p><h2 className="text-2xl font-normal">Glow Runner</h2></div>
           <button className="btn" onClick={onClose}>Close</button>
         </div>
         <canvas ref={ref} />
-        <p className="text-center text-[11px] mt-5" style={{ color: '#8a8a8a' }}>Space / ↑ jump · ↓ duck (swipe down on mobile) · A new friend every round</p>
+        <p className="text-center text-[11px] mt-5" style={{ color: 'var(--faint)' }}>Space / ↑ jump · ↓ duck (swipe down on mobile) · A new friend every round</p>
       </div>
     </div>
   )

@@ -14,7 +14,7 @@ export default function Campaigns() {
             <Link href={`/campaigns/${c.slug}`} className="card block h-full group">
               <Img src={c.image} alt={c.title} className="w-full mb-5" style={{ aspectRatio: '4/5' }} />
               <h3 className="text-base font-normal mb-2">{c.title}</h3>
-              <p className="text-sm leading-7" style={{ color: '#333' }}>{c.blurb}</p>
+              <p className="text-sm leading-7" style={{ color: 'var(--ink-soft)' }}>{c.blurb}</p>
               <span className="more">View campaign →</span>
             </Link></Reveal>)}
         </div>

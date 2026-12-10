@@ -21,7 +21,7 @@ export default function Resume() {
           </div>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3 mb-10">
             <a className="btn solid" href={r.pdf} download={r.download}>Download PDF</a>
-            <span className="text-xs" style={{ color: '#6b6b6b' }}>
+            <span className="text-xs" style={{ color: 'var(--muted)' }}>
               {resumeLinks.map(([k, href], i) => <span key={k}>{i > 0 && ' · '}<a className="underline" href={href} target={href.startsWith('http') ? '_blank' : undefined} rel="noreferrer">{k}</a></span>)}
             </span>
           </div>

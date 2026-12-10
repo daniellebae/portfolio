@@ -11,7 +11,7 @@ export default function Layout({ title, description, children }) {
       </Head>
       <Nav />
       <main className="page">{children}</main>
-      <footer className="text-center text-[11px]" style={{ color: '#8a8a8a', padding: '40px 0 60px' }}>© {new Date().getFullYear()} Danielle</footer>
+      <footer className="text-center text-[11px]" style={{ color: 'var(--faint)', padding: '40px 0 60px' }}>© {new Date().getFullYear()} Danielle</footer>
     </>
   )
 }

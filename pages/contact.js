@@ -8,14 +8,11 @@ export default function ContactPage() {
       <section className="wrap">
         <Reveal><h2 className="h2">Feel free to reach out!</h2>
           <p className="p mb-10">The best way to reach me is by email.</p>
-          <dl className="max-w-md">
+          <div className="text-sm leading-8">
             {site.emails.map(([label, email]) => (
-              <div key={email} className="flex justify-between items-baseline gap-6 py-5 text-sm" style={{ borderTop: '1px solid var(--line)' }}>
-                <dt style={{ color: '#6b6b6b' }}>{label}</dt>
-                <dd><a className="underline underline-offset-4" href={`mailto:${email}`}>{email}</a></dd>
-              </div>
+              <p key={email}>{label}: <a className="underline underline-offset-4" href={`mailto:${email}`}>{email}</a></p>
             ))}
-          </dl>
+          </div>
         </Reveal>
       </section>
     </Layout>

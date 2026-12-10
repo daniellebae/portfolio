@@ -31,8 +31,8 @@ export default function About() {
         </Reveal>
         <Reveal delay={120} className="md:sticky md:top-28">
           <dl key={lang} className="lang-fade">{t.facts.map(([k, v]) => (
-            <div key={k} className="flex justify-between gap-6 py-4 text-sm" style={{ borderTop: '1px solid #e2e2de' }}>
-              <dt style={{ color: '#6b6b6b' }}>{k}</dt><dd className="text-right">{v}</dd></div>
+            <div key={k} className="flex justify-between gap-6 py-4 text-sm" style={{ borderTop: '1px solid var(--line)' }}>
+              <dt style={{ color: 'var(--muted)' }}>{k}</dt><dd className="text-right">{v}</dd></div>
           ))}</dl>
         </Reveal>
       </div></div>
