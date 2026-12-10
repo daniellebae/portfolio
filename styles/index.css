@@ -1,11 +1,17 @@
+/* Alte Haas Grotesk by Yann Le Coroller (freeware; licence in /fonts/Alte_Haas_Grotesk_licence.txt) */
+@font-face { font-family:'Alte Haas Grotesk'; src:url('/fonts/alte-haas-grotesk-regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Alte Haas Grotesk'; src:url('/fonts/alte-haas-grotesk-bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+/* the site's typeface lives here: swap this one line to try another font */
+:root { --font:'Alte Haas Grotesk','Nanum Gothic Coding','Helvetica Neue',Arial,sans-serif; }
 /* palette: bone paper, dark blue ink. change a colour here and it changes everywhere */
 :root { --bg:#E3DAC9; --paper:#ECE5D8; --soft:#DDD3C1; --ink:#1B2A49; --ink-soft:#2C3B5C; --muted:#5B6781; --faint:#8790A1; --line:#CDC2AD; }
 html { scroll-behavior: smooth; }
-body { font-family:'Roboto Mono','Nanum Gothic Coding',ui-monospace,monospace; color:var(--ink); background:var(--bg); font-weight:300; -webkit-font-smoothing:antialiased; }
+body { font-family:var(--font); color:var(--ink); background:var(--bg); font-weight:400; -webkit-font-smoothing:antialiased; }
 .wrap { max-width:1040px; margin:0 auto; padding:0 clamp(24px,6vw,72px); }
 .section { min-height:100vh; display:flex; align-items:center; padding:120px 0; }
 .eyebrow { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin-bottom:20px; }
 .h2 { font-size:clamp(24px,3.2vw,34px); font-weight:400; line-height:1.3; margin-bottom:28px; }
+.h2::before { content:'[\00a0\00a0\00a0]\00a0\00a0'; }
 .p { font-size:15px; line-height:1.9; color:#333; max-width:46ch; }
 .btn { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 22px; border-radius:999px; font-size:13px; border:1px solid var(--ink); background:transparent; color:var(--ink); transition:background .25s,color .25s; cursor:pointer; }
 .btn:hover { background:var(--ink); color:var(--bg); }
@@ -24,7 +30,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 /* decrypt effect: letters start as empty slots, scramble, then lock in */
 .dc { color:transparent !important; border-radius:2px; background:linear-gradient(var(--line),var(--line)) center / 74% 66% no-repeat; }
-.dc.scr { color:var(--faint) !important; background-image:linear-gradient(var(--soft),var(--soft)); }
+.dc.scr { position:relative; background-image:linear-gradient(var(--soft),var(--soft)); }
+.dc.scr::after { content:attr(data-g); position:absolute; left:50%; top:0; transform:translateX(-50%); color:var(--faint); }
 .btn.solid .dc, .btn:hover .dc { background-image:linear-gradient(var(--ink-soft),var(--ink-soft)); }
 
 /* footer easter egg: a typing line above a red name seal */
@@ -117,12 +124,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 /* korean title: always exactly its two lines. it never wraps; instead its size follows the
    space left beside the stamp (the longer line is ~18.5 characters wide) */
 .about-title-row { container-type:inline-size; }
-.about[lang="ko"] .about-title-row .h2 { white-space:pre !important; font-size:min(23px, calc((100cqi - 96px) / 18.5)); line-height:1.6; }
+.about[lang="ko"] .about-title-row .h2 { white-space:pre !important; font-size:min(23px, calc((100cqi - 96px) / 23)); line-height:1.6; }
 
 /* campaign posts: all of a post's slides in a grid, posts separated by a faint line */
 .post { padding-top:64px; margin-top:56px; border-top:1px solid var(--line); scroll-margin-top:90px; }
 .post.first { border-top:0; margin-top:0; padding-top:0; }
-.post-title { font-size:15px; font-weight:500; margin-bottom:24px; }
+.post-title { font-size:15px; font-weight:700; margin-bottom:24px; }
 .post-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; }
 @media (min-width: 640px) { .post-grid { grid-template-columns:repeat(4, minmax(0,1fr)); } }
 @media (min-width: 900px) { .post-grid { grid-template-columns:repeat(5, minmax(0,1fr)); } }
