@@ -1,3 +1,4 @@
+import Signature from './Signature'
 import { useEffect, useRef, useState } from 'react'
 import Reveal from './Reveal'
 import Stamp from './Stamp'
@@ -27,6 +28,7 @@ export default function About() {
           </div>
           <div key={lang} className="lang-fade">
             {t.body.map((p, i) => <p key={i} className="p about-p mb-5">{p}</p>)}
+            <Signature />
           </div>
         </Reveal>
         <Reveal delay={120} className="md:sticky md:top-28">
