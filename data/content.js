@@ -87,6 +87,26 @@ export const campaigns = [
       ]) },
     ],
   },
+  {
+    slug: 'dubhacks-next', org: 'DubHacks Next', title: 'DubHacks Next', type: 'Instagram posts + carousels', date: '',
+    blurb: 'Social content for UW’s premier undergraduate startup incubator.',
+    role: 'Director of Marketing & Sponsorship',
+    details: [], results: [],
+    posts: [
+      { slug: 'round-robin', title: 'Round Robin', slides: slides('dubhacks-next/01-round-robin', [
+        'Round Robin cover: Matt Shobe, Peter Mueller and Aviel Ginsburg of Foundations', 'Matt and batch 5', 'Peter and batch 5', 'Aviel and batch 5',
+      ]) },
+      { slug: 'madrona-pitch-night', title: 'Madrona Pitch Night', slides: slides('dubhacks-next/02-madrona-pitch-night', [
+        'Madrona Pitch Night cover: Sabrina (Albert) Wu and Rasik Parikh of Madrona VC',
+        'Madrona and Chameleon', 'Madrona and Healr', 'Madrona and Iris', 'Madrona and BeamBell', 'Madrona and Sparks',
+        'Madrona and Hera', 'Madrona and HeartBeats', 'Madrona and Qualty', 'Madrona and HumanZero', 'Madrona and catalvst',
+        'Thank you, Madrona: group photo',
+      ]) },
+      { slug: 'truveta-speaker-spotlight', title: 'Speaker Spotlight: Truveta', slides: slides('dubhacks-next/03-truveta-speaker-spotlight', [
+        'Speaker spotlight cover: Jay Nanduri of Truveta', 'Jay Nanduri and batch 5', 'Thank you, Truveta: group photo',
+      ]) },
+    ],
+  },
 ]
 // the cover and the list of posts that have slides
 campaigns.forEach(c => {

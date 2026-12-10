@@ -66,7 +66,7 @@ function GameModal({ onClose }) {
     let game = null, alive = true
     loadGlowRunner().then(() => {
       if (!alive || !ref.current) return
-      game = window.GlowRunner.mount(ref.current, { background: getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#E3DAC9' })
+      game = window.GlowRunner.mount(ref.current, { background: getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#2E2C29' })
       ref.current.focus({ preventScroll: true })
     })
     const k = e => e.key === 'Escape' && onClose()
@@ -76,9 +76,9 @@ function GameModal({ onClose }) {
   }, [onClose])
   const line = useTyping(GAME_LINE, true)
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-6" style={{ background: 'rgba(227,218,201,.9)', backdropFilter: 'blur(18px)' }}
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 md:p-6" style={{ background: 'rgba(var(--bg-rgb),.9)', backdropFilter: 'blur(18px)' }}
       role="dialog" aria-modal="true" aria-label="Glow Runner game" onMouseDown={e => e.target === e.currentTarget && onClose()}>
-      <div className="w-full max-w-3xl bg-[var(--bg)] rounded-3xl p-6 md:p-10" style={{ border: '1px solid var(--line)', boxShadow: '0 30px 80px rgba(27,42,73,.10)' }}>
+      <div className="w-full max-w-3xl bg-[var(--bg)] rounded-3xl p-6 md:p-10" style={{ border: '1px solid var(--line)', boxShadow: '0 30px 80px rgba(0,0,0,.35)' }}>
         <div className="flex justify-between items-start mb-6">
           <div className="pr-6"><p className="game-line" aria-label={GAME_LINE[0]}><span aria-hidden="true">{line}<span className="caret" /></span></p><h2 className="text-2xl font-normal">Glow Runner</h2></div>
           <button className="btn" onClick={onClose}>Close</button>

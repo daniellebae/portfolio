@@ -13,7 +13,7 @@
   var PLAYER_X = 64;
   var GRAVITY = 2600, JUMP_V = -820, CUT_V = -380;
   var START_SPEED = 360, MAX_SPEED = 900, ACCEL = 9;
-  var INK = '#1B2A49', SOFT = '#8790A1', LINE = '#CDC2AD';   // bone & dark blue, to match the site   // light theme colours
+  var INK = '#F2E3A6', SOFT = '#8E8772', LINE = '#4A4640';   // dark stone & butter yellow, to match the site   // light theme colours
   var PLAYER_FRAMES = ['run1', 'run2', 'jump', 'dead'], DUCK_FRAMES = ['duck1', 'duck2'];
   var FONT = 'bold 14px ui-monospace, Menlo, Consolas, monospace';
   var HI_KEY = 'glowRunnerHi';
@@ -248,7 +248,7 @@
       else { ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H); }
 
       // pixel clouds (slow parallax)
-      ctx.fillStyle = '#ECE5D8';
+      ctx.fillStyle = '#3A3733';
       for (var i = 0; i < clouds.length; i++) {
         var c = clouds[i];
         var x = (((c.x - scroll * 0.08) % (W + 80)) + W + 80) % (W + 80) - 80;

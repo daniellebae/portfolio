@@ -6,7 +6,7 @@ export default function Nav() {
   const { pathname } = useRouter(); const [open, setOpen] = useState(false)
   const isActive = href => href === '/#about' ? pathname === '/' : pathname === href || pathname.startsWith(href + '/')
   return (
-    <header className="fixed top-0 inset-x-0 z-40" style={{ background: 'rgba(227,218,201,.85)', backdropFilter: 'blur(14px)', borderBottom: '1px solid var(--line)' }}>
+    <header className="fixed top-0 inset-x-0 z-40" style={{ background: 'rgba(var(--bg-rgb),.85)', backdropFilter: 'blur(14px)', borderBottom: '1px solid var(--line)' }}>
       <div className="wrap flex items-center justify-between" style={{ height: 56 }}>
         <Link href="/" className="text-sm font-normal">Danielle</Link>
         <button className="md:hidden text-sm min-h-[44px] px-2" onClick={() => setOpen(!open)} aria-expanded={open}>{open ? 'Close' : 'Menu'}</button>

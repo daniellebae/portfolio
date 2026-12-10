@@ -1,9 +1,9 @@
 // one social post: a quietly bolded title, then all of its slides laid out in a grid (no scrolling).
 // clicking a slide opens it full size.
-export default function PostCarousel({ post, onOpen, first = false }) {
+export default function PostCarousel({ post, onOpen, first = false, showTitle = true }) {
   return (
     <section id={post.slug} className={`post${first ? ' first' : ''}`}>
-      <h3 className="post-title">{post.title}</h3>
+      {showTitle && <h3 className="post-title">{post.title}</h3>}
       <div className="post-grid">
         {post.slides.map((s, i) => (
           <button key={s.src} className="post-slide zoomable" onClick={() => onOpen(i)} aria-label={`Enlarge slide ${i + 1} of ${post.slides.length}: ${s.alt}`}>

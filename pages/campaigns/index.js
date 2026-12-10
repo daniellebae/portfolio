@@ -1,23 +1,18 @@
 import Link from 'next/link'
 import Layout from '../../components/Layout'
 import Reveal from '../../components/Reveal'
-import Img from '../../components/Img'
 import { campaigns } from '../../data/content'
+
+// a simple list of campaigns: each name opens its list of posts
 export default function Campaigns() {
   return (
     <Layout title="My campaigns">
       <section className="wrap">
         <Reveal><h2 className="h2">Marketing projects I’ve worked on so far.</h2>
-          <p className="p mb-10 one-line">My work over the past three(ish) years. Click on any campaign to learn more about it.</p></Reveal>
-        <div className="grid md:grid-cols-3 gap-6">
-          {campaigns.map((c, i) => <Reveal key={c.slug} delay={i * 90}>
-            <Link href={`/campaigns/${c.slug}`} className="card block h-full group">
-              <Img src={c.image} alt={c.title} className="w-full mb-5" style={{ aspectRatio: '4/5' }} />
-              <h3 className="text-base font-normal mb-2">{c.title}</h3>
-              <p className="text-sm leading-7" style={{ color: 'var(--ink-soft)' }}>{c.blurb}</p>
-              <span className="more">View campaign →</span>
-            </Link></Reveal>)}
-        </div>
+          <p className="p mb-12 one-line">My work over the past three(ish) years. Click on any campaign to learn more about it.</p></Reveal>
+        <Reveal delay={80}><ul className="link-list">
+          {campaigns.map(c => <li key={c.slug}><Link href={`/campaigns/${c.slug}`}>{c.title} <span aria-hidden="true">→</span></Link></li>)}
+        </ul></Reveal>
       </section>
     </Layout>
   )
