@@ -7,7 +7,7 @@ import { campaigns } from '../../../data/content'
 export default function Campaign({ slug }) {
   const c = campaigns.find(x => x.slug === slug)
   return (
-    <Layout title={c.title} art="peaks.png" label="작업">
+    <Layout title={c.title} art={['peaks-left.png', 'peaks-right.png']} label="작업">
       <article className="wrap">
         <Link href="/campaigns" className="text-xs underline inline-block mb-10 min-h-[44px]">← All campaigns</Link>
         <Reveal><h2 className="h2">{c.title}</h2></Reveal>

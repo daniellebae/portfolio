@@ -4,9 +4,9 @@ import Reveal from '../../components/Reveal'
 import { writings } from '../../data/content'
 export default function Writing() {
   return (
-    <Layout title="Written works" art="lotus-bird.png" label="글">
+    <Layout title="Written works" art={['lotus-bird-left.png', 'lotus-bird-right.png']} label="글">
       <section className="wrap">
-        <Reveal><h2 className="h2">Articles, poems, and such.</h2>
+        <Reveal><h2 className="h2">Articles and such.</h2>
           <p className="p mb-6">Click any piece to read more.</p></Reveal>
         <ul className="mt-6">{writings.map((w, i) => <Reveal key={w.slug} delay={i * 70}><li>
           <Link href={`/writing/${w.slug}`} className="grid md:grid-cols-[90px_1fr_110px] gap-2 md:gap-6 py-6 group brush-top">

@@ -181,13 +181,13 @@ main.page, footer { position:relative; z-index:1; }
 @keyframes art-in { to { opacity:.16; } }
 @media (max-width:767px) { .page-art { width:78vw; } @keyframes art-in { to { opacity:.09; } } }
 /* a painting split in two: one half on each edge, each fading toward the content so it reads as continuing behind it */
-.page-art.pair { width:auto; height:min(84vh, 780px); max-height:none;
+.page-art.pair { width:auto; height:min(84vh, 780px); max-height:none; max-width:30vw; object-fit:contain; object-position:right bottom;
   -webkit-mask-image:linear-gradient(to left, #000 35%, transparent 100%), linear-gradient(to top, #000 70%, transparent);
   mask-image:linear-gradient(to left, #000 35%, transparent 100%), linear-gradient(to top, #000 70%, transparent); }
-.page-art.pair.left { right:auto; left:0;
+.page-art.pair.left { right:auto; left:0; object-position:left bottom;
   -webkit-mask-image:linear-gradient(to right, #000 35%, transparent 100%), linear-gradient(to top, #000 70%, transparent);
   mask-image:linear-gradient(to right, #000 35%, transparent 100%), linear-gradient(to top, #000 70%, transparent); }
-@media (max-width:767px) { .page-art.pair { height:56vh; } }
+@media (max-width:767px) { .page-art.pair { height:56vh; max-width:42vw; } }
 /* home: the magpie painting spread behind the opening greeting */
 .hero-art { position:absolute; left:50%; bottom:0; transform:translateX(-50%); width:min(1240px, 100vw); height:auto; z-index:0; pointer-events:none; opacity:0;
   -webkit-mask-image:radial-gradient(ellipse 60% 62% at 50% 55%, #000 55%, transparent 100%); mask-image:radial-gradient(ellipse 60% 62% at 50% 55%, #000 55%, transparent 100%);
@@ -196,7 +196,7 @@ main.page, footer { position:relative; z-index:1; }
 @media (max-width:767px) { .hero-art { width:190vw; bottom:auto; top:70px; } @keyframes hero-art-in { to { opacity:.2; } } }
 @media (prefers-reduced-motion:reduce) { .hero-art { animation-duration:.01s; animation-delay:0s; } }
 /* the page name written top to bottom down the left margin, like an inscription on a painting */
-.side-label { position:fixed; left:clamp(18px, 3vw, 44px); top:50%; transform:translateY(-50%); z-index:1; display:flex; flex-direction:column; align-items:center; gap:14px;
+.side-label { padding:18px 10px; border-radius:40px; background:radial-gradient(closest-side, var(--bg) 55%, transparent); position:fixed; left:clamp(18px, 3vw, 44px); top:50%; transform:translateY(-50%); z-index:1; display:flex; flex-direction:column; align-items:center; gap:14px;
   pointer-events:none; opacity:0; animation:label-in 1.4s .6s ease forwards; }
 .side-label span { writing-mode:vertical-rl; font-family:'Nanum Gothic Coding',var(--font); font-size:15px; letter-spacing:.6em; color:var(--muted); }
 .side-seal { display:block; width:15px; height:15px; background:url('/images/title-seal.svg') center/contain no-repeat; transform:rotate(-5deg); opacity:.85; }
