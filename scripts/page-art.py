@@ -120,7 +120,7 @@ def orchid(r):
         out.append(f'<circle cx="{x}" cy="{y}" r="2.6" fill="{BLOOM}" fill-opacity=".8"/>')
     return ''.join(out)
 
-for name, fn, seed in [('bamboo', bamboo, 3)]:  # the other pages use butter-yellow scans of Korean paintings (public/images/art/*.png)
+for name, fn, seed in []:  # the other pages use butter-yellow scans of Korean paintings (public/images/art/*.png)
     svg(name, fn(random.Random(seed)))
 print('ok')
 

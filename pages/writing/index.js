@@ -4,7 +4,7 @@ import Reveal from '../../components/Reveal'
 import { writings } from '../../data/content'
 export default function Writing() {
   return (
-    <Layout title="Written works" art="bamboo" label="글">
+    <Layout title="Written works" art="lotus-bird.png" label="글">
       <section className="wrap">
         <Reveal><h2 className="h2">Articles, poems, and such.</h2>
           <p className="p mb-6">Click any piece to read more.</p></Reveal>
