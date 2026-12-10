@@ -6,7 +6,7 @@ import { campaigns } from '../../data/content'
 // a simple list of campaigns: each name opens its list of posts
 export default function Campaigns() {
   return (
-    <Layout title="My campaigns" art="mountains" label="작업">
+    <Layout title="My campaigns" art="peaks.png" label="작업">
       <section className="wrap">
         <Reveal><h2 className="h2">Marketing projects I’ve worked on so far.</h2>
           <p className="p mb-12 one-line">My work over the past three(ish) years. Click on any campaign to learn more about it.</p></Reveal>

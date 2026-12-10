@@ -13,7 +13,7 @@ export default function Post({ slug, post }) {
   const prev = c.posts[i - 1], next = c.posts[i + 1]
   const [open, setOpen] = useState(null)
   return (
-    <Layout title={`${p.title} | ${c.title}`} art="mountains" label="작업">
+    <Layout title={`${p.title} | ${c.title}`} art="peaks.png" label="작업">
       <article className="wrap">
         <Link href={`/campaigns/${c.slug}`} className="text-xs underline inline-block mb-10 min-h-[44px]">← {c.title}</Link>
         <Reveal><h2 className="h2">{p.title}</h2></Reveal>

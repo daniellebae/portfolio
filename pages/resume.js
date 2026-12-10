@@ -10,7 +10,7 @@ export default function Resume() {
   const [which, setWhich] = useState('short')
   const r = resumes[which], full = which === 'full'
   return (
-    <Layout title="Resume" art="pine" label="이력서">
+    <Layout title="Resume" art="sun-moon-peaks.png" label="이력서">
       <section className="wrap">
         <Reveal>
           <div className="flex items-start justify-between gap-6">

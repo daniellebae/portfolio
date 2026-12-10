@@ -174,7 +174,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 
 /* page art: a faint ink painting in the bottom-right corner, fading in on load */
 main.page, footer { position:relative; z-index:1; }
-.page-art { position:fixed; right:0; bottom:0; width:min(44vw, 560px); height:auto; z-index:0; pointer-events:none; opacity:0;
+.page-art { position:fixed; right:0; bottom:0; width:min(48vw, 640px); height:auto; max-height:86vh; object-fit:contain; object-position:right bottom; z-index:0; pointer-events:none; opacity:0;
   -webkit-mask-image:linear-gradient(to left, #000 45%, transparent 95%), linear-gradient(to top, #000 60%, transparent);
   -webkit-mask-composite:source-in; mask-image:linear-gradient(to left, #000 45%, transparent 95%), linear-gradient(to top, #000 60%, transparent); mask-composite:intersect;
   animation:art-in 2.2s .3s ease forwards; }

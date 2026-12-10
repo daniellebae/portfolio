@@ -9,7 +9,7 @@ export default function PageArt({ art, label }) {
   }, [])
   return (
     <>
-      {art && <img className="page-art" src={`/images/art/${art}.svg`} alt="" aria-hidden="true" />}
+      {art && <img className="page-art" src={`/images/art/${art.includes('.') ? art : art + '.svg'}`} alt="" aria-hidden="true" />}
       {label && <div className="side-label" lang="ko" aria-hidden="true"><span>{label}</span><i className="side-seal" /></div>}
     </>
   )
