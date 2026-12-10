@@ -133,14 +133,52 @@ export const campaigns = [
         'Meet Healr', 'Healr team: Advait Raman', 'Healr poster on a tablet', 'Meet Qualty', 'Qualty team: Samuel Purnama, Reuben Santoso and Jove Pendapotan', 'Qualty poster on a tablet', 'Meet Wallzy', 'Wallzy team: Patrick Wijaya, George Evans Daenuwy, Calista Vidianto and Kezia Joesoef', 'Wallzy poster on a tablet', 'Meet BeamBell', 'BeamBell team: Arvin Hakakian and Anant Dhokia', 'BeamBell poster on a tablet', 'Meet Zither', 'Zither team: Alexander Zhu', 'Zither poster on a tablet', 'Meet Sparks', 'Sparks team: Zahra Taher and Aleeza Bhatti', 'Sparks poster on a tablet',
         'Meet Heartbeats', 'Heartbeats team: Hriesha Popat', 'Heartbeats poster on a tablet', 'Meet Nomad', 'Nomad team: Shreyank Gupta and Rahul Bonthu', 'Nomad poster on a tablet', 'Meet Chameleon', 'Chameleon team: Ronald Luong, Aditya Shirodkar and Ajit Mallavarapu', 'Chameleon poster on a tablet', 'Meet Nomi', 'Nomi team: Sophia Zhang, Anika Rao, Nandini Sinha, Taj Khandekar, Tharika Jayaraj and Aditi Agarwal', 'Nomi poster on a tablet', 'Meet Hera', 'Hera team: Meera Patel and Noelle So', 'Hera poster on a tablet', 'Meet Leasee', 'Leasee team: Sanjana Satagopan and Annika Chan', 'Leasee poster on a tablet',
       ]) },
+      { slug: 'salonagent', title: 'SalonAgent Branding', slides: slides('dubhacks-next/10-salonagent', [
+        'SalonAgent icon: a phone with a hat and glasses', 'SalonAgent wordmark', 'SalonAgent wordmark: who are we?',
+        'Most salons don\u2019t lose clients. They just couldn\u2019t answer the phone.', 'How it works for a salon owner, with a red rotary phone',
+        'SalonAgent wordmark with a phone cord',
+      ]) },
       { slug: 'demo-day-luma', title: 'Demo Day Luma Graphics', ratio: '1 / 1', slides: slides('dubhacks-next/06-demo-day-luma', [
         'NEXT batch 5 Demo Day in yellow pixel type with a pink pixel dinosaur', 'NEXT batch 5 Demo Day with soft orange gradient blobs',
         'NEXT Demo Day in green pixel type above a pixel-art park bench, lamp and tree', 'NEXT Demo Day pixel park scene, alternate layout',
         'NEXT batch 5 Demo Day in yellow pixel type with blue and yellow shapes',
       ]) },
+      { slug: 'demo-day-pamphlet', title: 'Demo Day Pamphlet', ratio: '1600 / 1237', wide: true, slides: slides('dubhacks-next/11-demo-day-pamphlet', [
+        'Demo Day pamphlet, outside: welcome to batch 5 and thank you to sponsors', 'Demo Day pamphlet, inside: about NEXT, program overview and project directory',
+      ]) },
       { slug: 'demo-day-recap', title: 'Demo Day Recap', slides: slides('dubhacks-next/07-demo-day-recap', [
         'NEXT batch 5 Demo Day recap', ...Array.from({ length: 13 }, (_, i) => `Demo Day photo gallery ${String(i + 1).padStart(2, '0')}: team presentations and booths`),
         'Thank you, batch 5: group photos in front of the Demo Day screen',
+      ]) },
+      { slug: 'welcome-batch-6', title: 'Welcome to Batch 6', ratio: '1 / 1', slides: slides('dubhacks-next/12-welcome-batch-6', [
+        'Congratulations! Welcome to batch 6, pink pixel type on white', 'Congratulations! Welcome to batch 6, white pixel type on pink',
+      ]) },
+    ],
+  },
+  {
+    slug: 'ikea-vietnam', org: 'UW Case Club', title: 'IKEA x Vietnam Case Competition', type: 'Case competition', date: 'Nov 2025',
+    blurb: 'Marketing and localization strategy for IKEA\u2019s entry into Vietnam. First place.',
+    role: 'Marketing mockups + presentation deck',
+    details: [], results: ['First place'],
+    posts: [
+      { slug: 'marketing-mockups', title: 'Marketing Mockups', slides: slides('ikea-vietnam/00-mockups', [
+        'Introducing IKEA x Vietnam', 'IKEA ad in Vietnamese: Scandinavian design, Vietnamese heart', 'IKEA ad: a reading chair for 254,000\u0111',
+        'IKEA ad in Vietnamese: small space? IKEA has it covered',
+      ]) },
+      { slug: 'presentation-deck', title: 'Presentation Deck', ratio: '16 / 9', wide: true, slides: slides('ikea-vietnam/01-deck', [
+        'Consumer behavior', 'Localization methods', 'Marketing strategy: e-commerce partnership with Shopee',
+        'Marketing strategy: influencer collaboration', 'Marketing strategy: influencer collaboration, second creator', 'Marketing strategy: IKEA Instagram implementation',
+      ]) },
+    ],
+  },
+  {
+    slug: 'ryan-white-conference', org: 'Leonard Resource Group', title: 'Ryan White Conference Restaurant Guides', type: 'Print guides', date: '2026',
+    blurb: 'Dining guides for 1,500+ conference attendees, built around the hotels they stayed at.',
+    role: 'Marketing & Communications Intern',
+    details: [], results: ['1,500+ attendees'],
+    posts: [
+      { slug: 'restaurant-guides', title: 'Restaurant Guides', ratio: '1545 / 1999', slides: slides('ryan-white/00-restaurant-guides', [
+        'In-hotel dining options at the Washington Hilton', 'In-hotel dining options: breakfast, lunch and dinner', 'Restaurants near the Washington Hilton',
       ]) },
     ],
   },
