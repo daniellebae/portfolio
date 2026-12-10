@@ -128,6 +128,9 @@ export const campaigns = [
         'Judging', 'Vision board', 'January calendar', 'Partiful: community night next Friday (1/23)', 'Join us for community dinner',
         'Thank you: feedback form',
       ]) },
+      { slug: 'project-series', title: 'Batch 5 Project Series', slides: slides('dubhacks-next/09-project-series', [
+        'Meet Iris', 'Iris team: Sthiti Patnaik and Saachi Dhamija', 'Iris poster on a tablet', 'Meet Madr', 'Madr team: Azim Memon and Abraham Gibson', 'Madr poster on a tablet', 'Meet ClearLobby', 'ClearLobby team: Shruthika Balasubramanian', 'ClearLobby poster on a tablet', 'Meet Query', 'Query team: Shreya Pandey and Saachi Surana', 'Query poster on a tablet', 'Meet MindMark', 'MindMark team: Chandana Robba', 'MindMark poster on a tablet', 'Meet Catalvst', 'Catalvst team: Aaron Li and William Pantel', 'Catalvst poster on a tablet',
+      ]) },
       { slug: 'demo-day-luma', title: 'Demo Day Luma Graphics', ratio: '1 / 1', slides: slides('dubhacks-next/06-demo-day-luma', [
         'NEXT batch 5 Demo Day in yellow pixel type with a pink pixel dinosaur', 'NEXT batch 5 Demo Day with soft orange gradient blobs',
         'NEXT Demo Day in green pixel type above a pixel-art park bench, lamp and tree', 'NEXT Demo Day pixel park scene, alternate layout',
