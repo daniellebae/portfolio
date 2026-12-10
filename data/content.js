@@ -197,6 +197,20 @@ export const campaigns = [
         'Breathe easy, dawgs: understanding the risks and the right resources, vaping edition', 'Most Huskies don\u2019t vape',
         'It\u2019s not just water vapor', 'Your pack has your back: quit resources', 'Alcohol and other drug consultations',
       ]) },
+      { slug: 'confidential-advocacy-draft-1', title: 'Confidential Advocacy: Draft 1', slides: slides('livewell/02-advocacy-draft-1', [
+        'What is Confidential Advocacy: confidential and protected, free for all students, no pressure to report', 'Your story is yours to tell',
+        'An advocate can help you', 'Where to find us',
+      ]) },
+      { slug: 'confidential-advocacy-draft-2', title: 'Confidential Advocacy: Draft 2', slides: slides('livewell/03-advocacy-draft-2', [
+        'What is Confidential Advocacy over a photo of the campus fountain, with colored tags', 'What is Confidential Advocacy over the fountain, with white tags',
+        'What is Confidential Advocacy over the fountain, with the three points listed above', 'What is Confidential Advocacy over a campus view toward Mount Rainier',
+        'Your story is yours to tell, over autumn trees', 'An advocate can help you, over a leafy campus street', 'Where to find us, over the campus view',
+        'Small changes that make your morning routine better, over the fountain at dusk',
+      ]) },
+      { slug: 'confidential-advocacy-draft-3', title: 'Confidential Advocacy: Draft 3', slides: slides('livewell/04-advocacy-draft-3', [
+        'What is Confidential Advocacy, in a serif typeface', 'Your story is yours to tell', 'An advocate can help you', 'Where to find us',
+        'Signs you\u2019re growing, even if it doesn\u2019t feel like it', 'You don\u2019t need permission from confidence, you just need momentum',
+      ]) },
     ],
   },
 ]
