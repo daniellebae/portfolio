@@ -24,8 +24,9 @@ export default function Home() {
       </Head>
       <Nav />
       <main>
-        <section id="top" className="section relative" style={{ paddingTop: 140 }}>
-          <div className="wrap grid md:grid-cols-2 gap-12 items-center w-full" style={{ opacity: heroFade, transform: `scale(${0.96 + heroFade * 0.04})`, transition: 'opacity .1s linear' }}>
+        <section id="top" className="section relative" style={{ paddingTop: 140, overflow: 'hidden' }}>
+          <img className="hero-art" src="/images/art/magpies.png" alt="" aria-hidden="true" />
+          <div className="wrap relative z-[1] grid md:grid-cols-2 gap-12 items-center w-full" style={{ opacity: heroFade, transform: `scale(${0.96 + heroFade * 0.04})`, transition: 'opacity .1s linear' }}>
             <div><Typewriter />
               <StampLinks /></div>
             <Img src={site.portrait} alt="Portrait of Danielle" className="w-full" style={{ aspectRatio: '3/4', maxWidth: 270, justifySelf: 'end', objectPosition: '60% 50%' }} />

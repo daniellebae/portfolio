@@ -9,7 +9,10 @@ export default function PageArt({ art, label }) {
   }, [])
   return (
     <>
-      {art && <img className="page-art" src={`/images/art/${art.includes('.') ? art : art + '.svg'}`} alt="" aria-hidden="true" />}
+      {/* one painting in the corner, or a pair split across both edges as if it continues behind the page */}
+      {art && (Array.isArray(art)
+        ? art.map((a, i) => <img key={a} className={`page-art pair ${i === 0 ? 'left' : ''}`} src={`/images/art/${a}`} alt="" aria-hidden="true" />)
+        : <img className="page-art" src={`/images/art/${art.includes('.') ? art : art + '.svg'}`} alt="" aria-hidden="true" />)}
       {label && <div className="side-label" lang="ko" aria-hidden="true"><span>{label}</span><i className="side-seal" /></div>}
     </>
   )
