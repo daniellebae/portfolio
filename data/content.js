@@ -182,6 +182,23 @@ export const campaigns = [
       ]) },
     ],
   },
+  {
+    slug: 'livewell', org: 'LiveWell @ UW', title: 'LiveWell @ UW', type: 'Instagram carousels', date: '',
+    blurb: 'Health and well-being content for UW students.',
+    role: '',
+    details: [], results: [],
+    posts: [
+      { slug: 'goodnight-huskies', title: 'Goodnight, Huskies', ratio: '3 / 4', slides: slides('livewell/00-goodnight-huskies', [
+        'Goodnight, huskies: tips to help you sleep tight, with a husky asleep by a window', 'What\u2019s the big deal about sleep?',
+        'Tips for getting a good night\u2019s rest', 'Tips for getting a good night\u2019s rest, part 2', 'Caffeine, alcohol, and sleep',
+        'Time management skills are important!', 'Trouble with sleep? LiveWell can help',
+      ]) },
+      { slug: 'breathe-easy-dawgs', title: 'Breathe Easy, Dawgs', ratio: '3 / 4', slides: slides('livewell/01-breathe-easy', [
+        'Breathe easy, dawgs: understanding the risks and the right resources, vaping edition', 'Most Huskies don\u2019t vape',
+        'It\u2019s not just water vapor', 'Your pack has your back: quit resources', 'Alcohol and other drug consultations',
+      ]) },
+    ],
+  },
 ]
 // the cover and the list of posts that have slides
 campaigns.forEach(c => {
