@@ -41,6 +41,22 @@ export const gallery = [ // add files to /public/images/gallery and list them he
   // title is the photo's description (alt text) and its caption when enlarged
   { src: '/images/gallery/01.jpg', title: 'Two people wading through the shallows at sunset' },
   { src: '/images/gallery/02.jpg', title: 'Friends and a dog on the beach at golden hour' },
+  { src: '/images/gallery/03.jpg', title: 'A family and their dog walking under blossoming trees' },
+  { src: '/images/gallery/04.jpg', title: 'Bento boxes on the grass' },
+  { src: '/images/gallery/05.jpg', title: 'A sunny park with the city skyline behind it' },
+  { src: '/images/gallery/06.jpg', title: 'A graduate in a red stole among sunlit trees' },
+  { src: '/images/gallery/07.jpg', title: 'A woman in a red skirt at the water’s edge at dusk' },
+  { src: '/images/gallery/08.jpg', title: 'A sailboat on the lake with the Space Needle behind it' },
+  { src: '/images/gallery/09.jpg', title: 'A World Cup match in Seattle, seen from above the stadium' },
+  { src: '/images/gallery/10.jpg', title: 'Two visitors seated before a large painting in a museum' },
+  { src: '/images/gallery/11.jpg', title: 'Playing guitar in warm light' },
+  { src: '/images/gallery/12.jpg', title: 'Sandwiches and noodles on a sunny table' },
+  { src: '/images/gallery/13.jpg', title: 'A ferry crossing the sound with Mount Rainier at sunset' },
+  { src: '/images/gallery/14.jpg', title: 'Children walking on a ship’s deck, seen from above' },
+  { src: '/images/gallery/15.jpg', title: 'Two people resting by the rocks on a beach' },
+  { src: '/images/gallery/16.jpg', title: 'A crowd of students on campus, in black and white' },
+  { src: '/images/gallery/17.jpg', title: 'A child silhouetted on the beach at sunset' },
+  { src: '/images/gallery/18.jpg', title: 'A full moon over the lake and bridge at night' },
 ]
 // ✏️ campaigns: each card opens its own page at /campaigns/<slug>
 //   posts: each social post in the campaign, shown as its own carousel (slides in order).
