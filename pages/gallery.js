@@ -7,7 +7,7 @@ import { gallery } from '../data/content'
 export default function Gallery() {
   const [open, setOpen] = useState(null)
   return (
-    <Layout title="Gallery">
+    <Layout title="Gallery" art="plum" label="사진">
       <section className="wrap">
         <Reveal><h2 className="h2">Enjoy these pictures!</h2>
           <p className="p mb-6">Taken via my Canon EOS R50 + Nikon Coolpix S6200</p></Reveal>

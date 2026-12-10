@@ -9,7 +9,7 @@ export default function Piece({ slug }) {
   const poem = w.kind.toLowerCase() === 'poem'
   const blocks = (w.body || '').split(/\n\s*\n/)
   return (
-    <Layout title={w.title} description={w.blurb}>
+    <Layout title={w.title} description={w.blurb} art="bamboo" label="글">
       <article className="wrap">
         <Link href="/writing" className="text-xs underline inline-block mb-10 min-h-[44px]">← All written works</Link>
         <div style={{ maxWidth: '64ch' }}>

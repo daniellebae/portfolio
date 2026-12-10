@@ -7,11 +7,11 @@ import { campaigns } from '../../../data/content'
 export default function Campaign({ slug }) {
   const c = campaigns.find(x => x.slug === slug)
   return (
-    <Layout title={c.title}>
+    <Layout title={c.title} art="mountains" label="작업">
       <article className="wrap">
         <Link href="/campaigns" className="text-xs underline inline-block mb-10 min-h-[44px]">← All campaigns</Link>
         <Reveal><h2 className="h2">{c.title}</h2></Reveal>
-        <Reveal delay={80}><ul className="link-list mt-6">
+        <Reveal delay={80}><ul className="link-list brush-list mt-6">
           {c.posts.map(p => <li key={p.slug}><Link href={`/campaigns/${c.slug}/${p.slug}`}>{p.title} <span aria-hidden="true">→</span></Link></li>)}
         </ul></Reveal>
       </article>

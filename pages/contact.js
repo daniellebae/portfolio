@@ -4,7 +4,7 @@ import { site } from '../data/content'
 
 export default function ContactPage() {
   return (
-    <Layout title="Contact">
+    <Layout title="Contact" art="orchid" label="연락">
       <section className="wrap">
         <Reveal><h2 className="h2">Feel free to reach out!</h2>
           <p className="p mb-10">The best way to reach me is by email.</p>
