@@ -1,9 +1,9 @@
 /* Alte Haas Grotesk by Yann Le Coroller (freeware; licence in /fonts/Alte_Haas_Grotesk_licence.txt) */
-@font-face { font-family:'Magazine Letter'; src:url('/fonts/magazine-letter.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Korean Calligraphy'; src:url('/fonts/korean-calligraphy.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
 @font-face { font-family:'Alte Haas Grotesk'; src:url('/fonts/alte-haas-grotesk-regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
 @font-face { font-family:'Alte Haas Grotesk'; src:url('/fonts/alte-haas-grotesk-bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
 /* the site's typeface lives here: swap this one line to try another font */
-:root { --font:'Alte Haas Grotesk','Nanum Gothic Coding','Helvetica Neue',Arial,sans-serif; --font-title:'Magazine Letter',var(--font); }
+:root { --font:'Alte Haas Grotesk','Nanum Gothic Coding','Helvetica Neue',Arial,sans-serif; --font-title:'Korean Calligraphy',var(--font); }
 /* palette: dark stone, butter yellow. change a colour here and it changes everywhere */
 :root { --bg:#2E2C29; --paper:#383531; --soft:#34312D; --ink:#F2E3A6; --ink-soft:#E4D59C; --muted:#B9AF89; --faint:#8E8772; --line:#4A4640; --bg-rgb:46,44,41; --stamp:#E8675B; }
 html { scroll-behavior: smooth; }
@@ -161,7 +161,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (min-width: 640px) { .post-grid.wide { grid-template-columns:repeat(2, minmax(0,1fr)); } }
 @media (min-width: 900px) { .post-grid.wide { grid-template-columns:repeat(3, minmax(0,1fr)); } }
 
-/* section titles in Magazine Letter (About keeps the body font); characters it lacks, like the brackets, fall back */
+/* section titles in Korean Calligraphy (About keeps the body font) */
 .h2 { font-family:var(--font-title); }
 .about .h2 { font-family:var(--font); }
 /* sign-off under the bio */
