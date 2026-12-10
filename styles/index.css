@@ -166,3 +166,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .about .h2 { font-family:var(--font); }
 /* sign-off under the bio */
 .signature { display:block; width:min(260px, 62%); height:auto; margin:28px 0 0 -6px; color:var(--ink); filter:drop-shadow(0 0 3px var(--bg)) drop-shadow(0 0 10px var(--bg)); }
+
+/* a mini red seal after each calligraphy title, like a signed painting (About keeps its own KOR stamp) */
+.h2::after { content:''; display:inline-block; width:.62em; height:.62em; margin-left:.32em; vertical-align:.08em;
+  background:url('/images/title-seal.svg') center/contain no-repeat; transform:rotate(-5deg); }
+.about .h2::after { content:none; }
