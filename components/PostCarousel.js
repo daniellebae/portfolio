@@ -8,7 +8,7 @@ export default function PostCarousel({ post, onOpen, first = false, showTitle = 
         {post.slides.map((s, i) => (
           <button key={s.src} className="post-slide zoomable" onClick={() => onOpen(i)} aria-label={`Enlarge slide ${i + 1} of ${post.slides.length}: ${s.alt}`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={s.src} alt={s.alt} loading="lazy" width="1080" height="1350" />
+            <img src={s.src} alt={s.alt} loading="lazy" width="1080" height="1350" style={post.ratio ? { aspectRatio: post.ratio } : undefined} />
           </button>
         ))}
       </div>

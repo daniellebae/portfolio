@@ -114,6 +114,11 @@ export const campaigns = [
       { slug: 'truveta-speaker-spotlight', title: 'Speaker Spotlight: Truveta', slides: slides('dubhacks-next/03-truveta-speaker-spotlight', [
         'Speaker spotlight cover: Jay Nanduri of Truveta', 'Jay Nanduri and batch 5', 'Thank you, Truveta: group photo',
       ]) },
+      { slug: 'batch-5-merch', title: 'Batch 5 Merch Designs', ratio: '1556 / 2000', slides: slides('dubhacks-next/04-batch-5-merch', [
+        'batch 5 wordmark with a metallic x', 'NEXT @ UW halftone poster: Ideate, build, create. Batch 05, ’25–’26', 'Italic next wordmark on red',
+        'batch 5 in tilted italic type on red', 'NEXT batch 5 in red on navy', 'Batch 5 member names in red on navy', 'NEXT batch 5 in soft blue on navy',
+        'Batch 5 member names in soft blue on navy', 'next wordmark on black', 'Three stars: @ next batch 05, ideate. build. create.',
+      ]) },
     ],
   },
 ]
