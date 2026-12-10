@@ -93,6 +93,15 @@ export const campaigns = [
     role: 'Director of Marketing & Sponsorship',
     details: [], results: [],
     posts: [
+      { slug: 'meet-batch-5', title: 'Meet Batch 5', slides: slides('dubhacks-next/00-meet-batch-5', [
+        'Meet Batch 5 title slide',
+        'Iris: Sthiti Patnaik and Saachi Dhamja', 'Madr: Azim Manon and Abraham Gibson', 'ClearLobby: Shruthika Balasubramanian',
+        'Query: Shreya Pandey and Saachi Surana', 'MindMark: Chandana Robba', 'catalvst: Aaron Li and William Pantel', 'Healr: Advait Raman',
+        'Qualty: Samuel Purnama, Reuben Santoso and Jove Pendapotan', 'Wallzy: Patrick Wijaya, George Evans Daenuwy, Calista Vidianto and Kezia Joesoef',
+        'BeamBell: Arvin Hakakia and Anant Dhokia', 'Zither: Alexander Zhu', 'Sparks: Zahra Taher and Aleeza Bhatti', 'HeartBeats: Hriesha Popat',
+        'Nomad: Shreyank Gupta and Rahul Bonthu', 'Chameleon: Ronald Luong, Aditya Shirodkar and Ajit Mallavarapu',
+        'Nomi: Sophia Zhang, Anika Rao, Nandini Sinha, Taj Khandekar, Tharika Jayaraj and Aditi Agarwal',
+      ]) },
       { slug: 'round-robin', title: 'Round Robin', slides: slides('dubhacks-next/01-round-robin', [
         'Round Robin cover: Matt Shobe, Peter Mueller and Aviel Ginsburg of Foundations', 'Matt and batch 5', 'Peter and batch 5', 'Aviel and batch 5',
       ]) },

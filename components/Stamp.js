@@ -1,5 +1,5 @@
 // a red korean-style seal (dojang) that switches the bio's language
-const RED = '#c4342d'
+const RED = '#E8675B' // lighter red, easier to see on dark stone
 export default function Stamp({ text, hint, label, onClick }) {
   const hangul = /[가-힣]/.test(text)
   return (

@@ -26,7 +26,7 @@ function useTyping(LINES, start, pace = NORMAL) {
 
 // a red seal (dojang) with a rooster drawn in single brush lines: born in the year of the wood rooster
 function RoosterSeal() {
-  const RED = '#c4342d'
+  const RED = '#E8675B' // lighter red, easier to see on dark stone
   return (
     <svg viewBox="0 0 100 100" className="name-seal" aria-hidden="true">
       <defs>

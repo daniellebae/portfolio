@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 // a row of worn red seals under the greeting, each one a door to a page.
 // hovering (or focusing) a seal lifts it and names where it goes.
-const RED = '#c4342d'
+const RED = '#E8675B' // lighter red, easier to see on dark stone
 const L = { fill: 'none', stroke: RED, strokeWidth: 3.2, strokeLinecap: 'round', strokeLinejoin: 'round' }
 
 const ICONS = {
